@@ -24,7 +24,7 @@ Consultadas el 04-12-2026. Verifica la versión estable vigente antes de impleme
 
 ## MLOps, agentes y serving
 - MLflow Tracking: https://mlflow.org/docs/latest/tracking
-- MLflow Model Registry: https://mlflow.org/docs/latest/registry/
+- MLflow Model Registry: https://mlflow.org/docs/latest/registry/\n- Weights & Biases — Tracking: https://docs.wandb.ai/guides/track/
 - LangGraph: https://docs.langchain.com/oss/python/langgraph/overview
 - Model Context Protocol: https://modelcontextprotocol.io/docs
 - vLLM: https://docs.vllm.ai/
