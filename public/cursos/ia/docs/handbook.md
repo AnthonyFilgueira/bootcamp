@@ -167,3 +167,26 @@ Laravel mantiene autenticación, tenants, permisos, lógica de negocio y auditor
 - Potenciate: no hay repositorio accesible identificado con ese nombre en la cuenta/organización consultada; requiere identificar el repositorio antes de definir un caso de uso.
 
 Todos los ejemplos de integración son diseños de laboratorio. No se ha ejecutado ningún cambio en productos de producción.
+
+## 11. Distribución, experiment tracking y serving avanzado
+
+### Entrenamiento distribuido
+Cuando un modelo o dataset no cabe en un dispositivo, hay varias estrategias:
+- Data parallelism replica el modelo y reparte batches; sincroniza gradientes.
+- DistributedDataParallel (DDP) mantiene una réplica por GPU y sincroniza gradientes de forma eficiente.
+- Tensor parallelism divide operaciones de capas entre dispositivos.
+- Pipeline parallelism distribuye bloques/capas y mueve activaciones entre etapas.
+- FSDP/ZeRO fragmenta parámetros, gradientes y estados del optimizador para reducir memoria por GPU.
+
+La distribución añade comunicación, complejidad y puntos de fallo. Empieza con una GPU y profiling; distribuye cuando las medidas demuestren que el problema lo requiere. Registra hardware, versión CUDA, precisión, batch, tokens/segundo y uso de memoria.
+
+### Experiment tracking
+MLflow es la opción base del curso porque puede registrar parámetros, métricas, artefactos y modelos. Weights & Biases es una alternativa para tracking colaborativo, visualización de runs, sweeps y artefactos. No registres datos personales ni prompts sensibles por defecto; usa redacción y permisos.
+
+### Serving de modelos
+- FastAPI es útil para exponer contratos propios y lógica de aplicación.
+- vLLM se enfoca en serving de LLM con batching continuo y uso eficiente de KV cache.
+- Hugging Face TGI ofrece un servidor de inferencia dedicado.
+- Para modelos tabulares pequeños, un proceso Python o servicio gestionado puede ser suficiente.
+
+Define timeout, concurrencia, límites de tokens, batching, colas, rate limit, warm-up, health checks, canary y rollback. Prueba carga con la misma distribución de solicitudes que producción. Una media de latencia no sustituye p95/p99.
