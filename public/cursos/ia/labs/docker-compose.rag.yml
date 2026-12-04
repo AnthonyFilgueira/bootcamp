@@ -1,0 +1,19 @@
+services:
+  pgvector:
+    image: pgvector/pgvector:pg16
+    container_name: innodit-ai-pgvector
+    environment:
+      POSTGRES_DB: innodit_rag
+      POSTGRES_USER: innodit
+      POSTGRES_PASSWORD: local-only-change-me
+    ports:
+      - "55432:5432"
+    volumes:
+      - innodit-rag-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U innodit -d innodit_rag"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+volumes:
+  innodit-rag-data:
