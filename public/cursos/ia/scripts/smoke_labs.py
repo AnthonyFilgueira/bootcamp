@@ -18,7 +18,7 @@ def run_lab(name: str, env: dict[str, str]) -> None:
 def main() -> int:
     with tempfile.TemporaryDirectory(prefix="innodit-ai-smoke-") as tmp:
         env = os.environ.copy()
-        env["MLFLOW_TRACKING_URI"] = pathlib.Path(tmp, "mlruns").as_uri()
+        env["MLFLOW_TRACKING_URI"] = f"sqlite:///{pathlib.Path(tmp, 'mlflow.db')}"
         run_lab("ml_baseline.py", env)
         run_lab("pytorch_autograd.py", env)
         run_lab("mlflow_experiment.py", env)
