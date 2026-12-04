@@ -5,7 +5,7 @@ import unittest
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 AUDIO = ROOT / "audio"
-TIMESTAMP = re.compile(r"^\\d{2}:\\d{2}:\\d{2}\\.\\d{3} --> \\d{2}:\\d{2}:\\d{2}\\.\\d{3}$")
+TIMESTAMP = re.compile(r"^\d{2}:\d{2}:\d{2}\.\d{3} --> \d{2}:\d{2}:\d{2}\.\d{3}$")
 
 class AudioAssetTests(unittest.TestCase):
     @classmethod
@@ -27,8 +27,9 @@ class AudioAssetTests(unittest.TestCase):
                 self.assertEqual(lines[0], "WEBVTT", captions.name)
                 cue_lines = [line for line in lines if " --> " in line]
                 self.assertGreater(len(cue_lines), 0, captions.name)
-                self.assertTrue(all(TIMESTAMP.match(line) for line in cue_lines), captions.name)
-                self.assertEqual(len(cue_lines), sum(bool(line.strip()) for line in lines[1:] if " --> " not in line and line != "WEBVTT"), captions.name)
+                self.assertTrue(all(TIMESTAMP.fullmatch(line) for line in cue_lines), captions.name)
+                text_lines = [line for line in lines[1:] if line.strip() and " --> " not in line]
+                self.assertEqual(len(cue_lines), len(text_lines), captions.name)
 
 if __name__ == "__main__":
     unittest.main()
