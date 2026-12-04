@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:11.935
+Experimentos, modelos y CI/CD MLflow registra parámetros, métricas, artefactos y modelos; el Model Registry conserva linaje y versiones.
+
+00:00:11.935 --> 00:00:16.417
+Cada entrenamiento debe ser reproducible y promovido mediante pruebas.
+
+00:00:16.417 --> 00:00:22.512
+Docker empaqueta runtime; Kubernetes aporta orquestación cuando la escala y operación lo justifican.
+
+00:00:22.512 --> 00:00:32.287
+Para serving de LLM considera vLLM o TGI; mide tokens por segundo, p50/p95, concurrencia, coste y errores.
+
+00:00:32.287 --> 00:00:38.441
+Commit + dataset + config → entrenamiento → MLflow → validación → staging → producción.

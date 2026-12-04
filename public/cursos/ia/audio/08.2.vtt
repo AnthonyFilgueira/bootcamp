@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.070
+Dataset, SFT y PEFT reproducibles Construye datos representativos, limpios y licenciados.
+
+00:00:07.070 --> 00:00:13.537
+Define esquema, deduplica, separa train/validation/test y documenta anotadores.
+
+00:00:13.537 --> 00:00:19.412
+Supervised fine-tuning optimiza respuestas objetivo; PEFT reduce parámetros entrenables.
+
+00:00:19.412 --> 00:00:28.270
+Registra modelo base y commit, dataset hash, tokenizer, hiperparámetros, hardware, semilla, métricas y adaptador.
+
+00:00:28.270 --> 00:00:33.286
+Evalúa regresiones, seguridad y comportamiento fuera de distribución.
+
+00:00:33.286 --> 00:00:39.335
+Dataset versionado → SFTTrainer → adaptador LoRA → evaluación comparativa → registro.

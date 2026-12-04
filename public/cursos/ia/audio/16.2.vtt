@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:13.363
+Entrevista técnica y portfolio Prepara explicaciones de leakage, bias-variance, precision/recall, embeddings, atención, RAG vs fine-tuning, LoRA, evaluación y despliegue.
+
+00:00:13.363 --> 00:00:19.632
+Practica diseño de sistemas: volumen, SLA, privacidad, coste, fallos y fallback.
+
+00:00:19.632 --> 00:00:23.626
+Presenta decisiones y resultados reales, no solo demos.
+
+00:00:23.626 --> 00:00:32.461
+La matriz laboral del curso usa anuncios observados el 4 de diciembre de 2026 y distingue requisitos publicados de tendencias.
+
+00:00:32.461 --> 00:00:38.568
+Caso de diseño: asistente RAG empresarial con 100 tenants, ACL y auditoría.

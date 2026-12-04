@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:14.036
+Pruebas, demo y criterios de aceptación El proyecto aprueba cuando responde con evidencia, se abstiene sin evidencia, cita fuentes, mantiene aislamiento, registra métricas y supera pruebas de acceso cruzado.
+
+00:00:14.036 --> 00:00:19.331
+Añade pruebas de latencia y coste, despliegue reproducible y plan de rollback.
+
+00:00:19.331 --> 00:00:24.102
+La demo debe distinguir datos simulados de servicios ejecutados realmente.
+
+00:00:24.102 --> 00:00:31.300
+Checklist automatizable: calidad, seguridad, operación, reproducibilidad y documentación.

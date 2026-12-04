@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:14.861
+Construir el pipeline completo Implementa un RAG sobre documentación pública/sintética: extracción, limpieza, chunking, embeddings, pgvector, búsqueda híbrida, reranking, citas y evaluación.
+
+00:00:14.861 --> 00:00:17.229
+Usa un tenant por dataset de prueba.
+
+00:00:17.229 --> 00:00:23.545
+La API recibe identidad autenticada, aplica ACL y devuelve referencias de evidencia.
+
+00:00:23.545 --> 00:00:27.934
+Mide baseline antes de optimizar y registra decisiones de diseño.
+
+00:00:27.934 --> 00:00:32.554
+Diagrama end-to-end con etiquetas de datos sintéticos y controles de acceso.

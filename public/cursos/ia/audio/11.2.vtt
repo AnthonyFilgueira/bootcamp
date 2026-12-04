@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:14.826
+Diseño de APIs y límites de confianza Nunca aceptes tenant_id como autoridad si el cliente puede manipularlo; deriva el contexto de identidad desde un token firmado o una llamada interna autenticada.
+
+00:00:14.826 --> 00:00:21.943
+Valida payloads, aplica rate limits, cuotas, scopes, idempotency keys y protección contra replay.
+
+00:00:21.943 --> 00:00:27.841
+React y React Native consumen APIs de negocio, no credenciales de proveedores de modelos.
+
+00:00:27.841 --> 00:00:31.939
+Cliente → Laravel auth → API interna firmada → servicio Python.

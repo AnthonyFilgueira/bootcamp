@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.452
+Fine-tuning con LoRA/QLoRA Selecciona un modelo abierto pequeño compatible con hardware disponible y licencia aceptable.
+
+00:00:08.452 --> 00:00:13.305
+Construye un dataset de instrucciones específico y sintético o autorizado.
+
+00:00:13.305 --> 00:00:19.435
+Ejecuta SFT con LoRA; si la GPU y librerías lo permiten, prueba QLoRA.
+
+00:00:19.435 --> 00:00:24.369
+Compara el modelo base y el adaptado en un golden set idéntico.
+
+00:00:24.369 --> 00:00:28.154
+No asumas que fine-tuning añade conocimiento actualizado.
+
+00:00:28.154 --> 00:00:32.508
+Modelo base → adaptador → comparación de respuestas → artefacto versionado.

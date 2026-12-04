@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:11.227
+Observabilidad, coste y gobernanza Observa calidad, drift, distribución de entradas, latencia, tokens, errores, disponibilidad y coste por tenant.
+
+00:00:11.227 --> 00:00:15.732
+Mantén evaluaciones offline y online, alertas y rollback.
+
+00:00:15.732 --> 00:00:24.067
+Aplica redacción de PII, gestión de secretos, control de acceso, retención, inventario de modelos y evaluación de riesgos.
+
+00:00:24.067 --> 00:00:31.150
+GPU y CUDA requieren perfiles medidos; cuantización reduce memoria a cambio de posibles cambios de calidad.
+
+00:00:31.150 --> 00:00:37.233
+Dashboard: latencia, tokens, coste, tasa de abstención, groundedness, drift.

@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.605
+CNN, secuencias, atención y GPU CNN explotan patrones locales y compartición de pesos en imágenes.
+
+00:00:07.605 --> 00:00:15.174
+RNN y LSTM procesan secuencias con estado; Transformers usan atención para relacionar tokens en paralelo.
+
+00:00:15.174 --> 00:00:22.442
+Transfer learning reutiliza representaciones preentrenadas y suele ser la primera opción frente a entrenar desde cero.
+
+00:00:22.442 --> 00:00:29.629
+GPU acelera operaciones matriciales; mide memoria, throughput y latencia, no solo uso de GPU.
+
+00:00:29.629 --> 00:00:35.120
+Imagen → convoluciones → mapas de características; tokens → atención → bloques Transformer.

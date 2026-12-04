@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.348
+Informe experimental y decisión técnica Compara exactitud, formato, robustez, seguridad, latencia, VRAM y coste.
+
+00:00:08.348 --> 00:00:13.433
+Si RAG resuelve el problema con mejor trazabilidad, no fuerces fine-tuning.
+
+00:00:13.433 --> 00:00:19.412
+Si el modelo empeora en capacidades generales, documenta regresiones y descarta el adaptador.
+
+00:00:19.412 --> 00:00:24.636
+Publica modelo y dataset solo cuando licencias y privacidad lo permitan.
+
+00:00:24.636 --> 00:00:29.176
+Tabla antes/después con intervalo y ejemplos revisados.

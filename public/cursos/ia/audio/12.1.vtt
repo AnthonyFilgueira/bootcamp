@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:12.330
+Organízate: clasificación y asistente de finanzas El README del producto describe una aplicación multitenant para gestión administrativa personal, familiar y de negocios, con aislamiento por espacio.
+
+00:00:12.330 --> 00:00:20.225
+Casos de estudio posibles: clasificación sugerida de movimientos, extracción de comprobantes y explicación de cuotas.
+
+00:00:20.225 --> 00:00:24.056
+Son hipótesis de laboratorio, no funcionalidades existentes.
+
+00:00:24.056 --> 00:00:31.254
+No se envían datos financieros reales a modelos externos sin autorización, minimización y política de privacidad.
+
+00:00:31.254 --> 00:00:37.036
+Comprobante sintético → OCR/extracción → validación → sugerencia → confirmación humana.

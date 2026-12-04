@@ -1,0 +1,22 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.220
+Retrieval híbrido, reranking y evaluación Búsqueda semántica encuentra significado; búsqueda léxica encuentra términos exactos.
+
+00:00:08.220 --> 00:00:13.328
+La búsqueda híbrida combina ambas, por ejemplo con Reciprocal Rank Fusion.
+
+00:00:13.328 --> 00:00:17.427
+Filtra por tenant y permisos antes de devolver resultados.
+
+00:00:17.427 --> 00:00:20.619
+Un reranker ordena candidatos con más precisión.
+
+00:00:20.619 --> 00:00:30.105
+Evalúa recall@k, MRR y nDCG para retrieval; faithfulness, relevancia y cobertura de citas para respuestas.
+
+00:00:30.105 --> 00:00:35.910
+Prueba prompt injection en documentos y trata el contenido recuperado como dato no confiable.
+
+00:00:35.910 --> 00:00:41.540
+Consulta → rewrite opcional → BM25 + vector → RRF → reranker → contexto citado.

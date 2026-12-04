@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.895
+Aislamiento multitenant y seguridad El filtro de tenant no puede depender del prompt ni de metadatos aportados por el usuario.
+
+00:00:07.895 --> 00:00:15.650
+Deriva identidad y permisos de la sesión autenticada, aplica autorización en servidor y filtra en cada consulta.
+
+00:00:15.650 --> 00:00:18.901
+Evita IDs predecibles como único control.
+
+00:00:18.901 --> 00:00:25.112
+Añade pruebas negativas de acceso cruzado, auditoría, retención, borrado y cifrado.
+
+00:00:25.112 --> 00:00:30.012
+Considera RLS en PostgreSQL y defensa en profundidad.
+
+00:00:30.012 --> 00:00:35.027
+Identidad → autorización → filtro tenant → retrieval → verificación de ACL → respuesta.

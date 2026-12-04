@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.026
+Evals para RAG y LLM Crea un golden set representativo y versionado.
+
+00:00:06.026 --> 00:00:16.509
+Para retrieval mide recall@k, MRR y nDCG; para respuestas mide exactitud, relevancia, groundedness, citas y abstención.
+
+00:00:16.509 --> 00:00:21.804
+Combina evaluación determinista, revisión humana y LLM-as-judge calibrado.
+
+00:00:21.804 --> 00:00:28.375
+Incluye casos adversariales, datos fuera de dominio, preguntas sin respuesta y regresiones entre versiones.
+
+00:00:28.375 --> 00:00:34.017
+Pipeline de evaluación: dataset → retrieval → respuesta → métricas → revisión → release gate.

@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.384
+Regresión, clasificación y árboles Regresión estima magnitudes continuas; clasificación asigna clases.
+
+00:00:07.384 --> 00:00:10.170
+Empieza con una línea base interpretable.
+
+00:00:10.170 --> 00:00:22.372
+Regresión lineal y logística ayudan a entender relaciones; árboles modelan reglas; Random Forest reduce varianza mediante ensambles; Gradient Boosting corrige errores secuencialmente.
+
+00:00:22.372 --> 00:00:29.756
+XGBoost y LightGBM suelen ser fuertes en datos tabulares, pero deben compararse con validación honesta.
+
+00:00:29.756 --> 00:00:35.561
+Árbol de decisión: divisiones por variables; bosque: agregación de muchos árboles.

@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.472
+Redes neuronales y backpropagation Una neurona combina entradas con pesos y sesgo, aplica una función de activación y transmite el resultado.
+
+00:00:10.472 --> 00:00:12.516
+Las capas componen funciones.
+
+00:00:12.516 --> 00:00:21.211
+Durante forward pass se calcula la predicción y la pérdida; autograd calcula derivadas; el optimizador actualiza parámetros.
+
+00:00:21.211 --> 00:00:29.164
+PyTorch es la prioridad didáctica por su ecosistema, flexibilidad y adopción en investigación y modelos abiertos.
+
+00:00:29.164 --> 00:00:34.992
+TensorFlow/Keras sigue siendo relevante en producción y ecosistemas existentes.
+
+00:00:34.992 --> 00:00:40.484
+Tensor → capas lineales → ReLU → logits → loss → backward → optimizer.step().

@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.618
+Orquestación segura y evaluación Limita herramientas, argumentos, tiempo, presupuesto y número de pasos.
+
+00:00:06.618 --> 00:00:11.726
+Exige aprobación humana para pagos, borrados y cambios irreversibles.
+
+00:00:11.726 --> 00:00:15.348
+La memoria debe tener retención y aislamiento explícitos.
+
+00:00:15.348 --> 00:00:22.535
+Evalúa éxito de tarea, pasos innecesarios, llamadas inválidas, fugas de datos, coste y latencia.
+
+00:00:22.535 --> 00:00:30.650
+Registra entradas, decisiones observables, herramientas, resultados y aprobaciones; no registres secretos.
+
+00:00:30.650 --> 00:00:35.736
+Agente con permisos de solo lectura; aprobación humana para acciones mutantes.

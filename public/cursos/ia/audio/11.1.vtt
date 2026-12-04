@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.475
+Arquitectura de servicio Python Separa el servicio de IA cuando tenga dependencias, escalado, GPU, ciclo de despliegue o equipo distinto.
+
+00:00:08.475 --> 00:00:13.653
+Mantén lógica de negocio, identidad y autorización en el backend principal.
+
+00:00:13.653 --> 00:00:20.805
+Laravel puede consumir FastAPI por HTTP, publicar trabajos en colas y recibir resultados por eventos.
+
+00:00:20.805 --> 00:00:27.725
+Usa contratos versionados, idempotencia, timeouts, circuit breakers y trazabilidad distribuida.
+
+00:00:27.725 --> 00:00:33.483
+Laravel API → cola/evento → FastAPI → modelo/vector store → respuesta estructurada.

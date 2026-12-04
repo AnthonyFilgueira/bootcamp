@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.266
+Representar problemas con datos Una solución de aprendizaje automático comienza traduciendo una pregunta de negocio a variables observables.
+
+00:00:08.266 --> 00:00:16.451
+Cada fila representa una observación; cada columna, una característica; y la etiqueta representa aquello que queremos estimar.
+
+00:00:16.451 --> 00:00:21.037
+Una matriz X contiene características y un vector y contiene etiquetas.
+
+00:00:21.037 --> 00:00:26.192
+Álgebra lineal permite expresar transformaciones como productos matriciales.
+
+00:00:26.192 --> 00:00:38.708
+La probabilidad modela incertidumbre; la estadística ayuda a inferir patrones; el cálculo mide cómo cambia una función; y la optimización busca parámetros que minimizan una pérdida.
+
+00:00:38.708 --> 00:00:45.291
+Matriz X → función fθ → predicción ŷ → pérdida L(y, ŷ).

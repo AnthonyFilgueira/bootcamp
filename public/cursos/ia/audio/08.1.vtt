@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:12.086
+Entrenar desde cero vs adaptar Entrenar desde cero inicializa pesos y aprende representaciones desde grandes corpus; exige datos, cómputo, investigación y presupuesto sustancial.
+
+00:00:12.086 --> 00:00:17.554
+Fine-tuning continúa el entrenamiento de un modelo preentrenado con ejemplos de una tarea.
+
+00:00:17.554 --> 00:00:25.925
+LoRA entrena matrices de bajo rango y congela pesos base; QLoRA combina cuantización de 4 bits y adaptadores.
+
+00:00:25.925 --> 00:00:29.826
+RAG añade conocimiento recuperable sin entrenar pesos.
+
+00:00:29.826 --> 00:00:33.599
+Prompt engineering controla instrucciones sin cambiar parámetros.
+
+00:00:33.599 --> 00:00:40.124
+Cinco carriles: prompt, RAG, LoRA/QLoRA, fine-tuning completo, pretraining.

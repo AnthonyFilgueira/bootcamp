@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:14.060
+Diseño de inferencia y selección de modelos Selecciona modelos por calidad medida en tu tarea, licencia, privacidad, latencia, throughput, contexto, idioma, coste total y capacidad de servirlos.
+
+00:00:14.060 --> 00:00:23.650
+Structured outputs reducen ambigüedad; function calling permite proponer llamadas a herramientas, pero la aplicación debe validar argumentos y permisos.
+
+00:00:23.650 --> 00:00:27.771
+Compara modelos con un conjunto de pruebas propio y versionado.
+
+00:00:27.771 --> 00:00:32.148
+Gateway de modelos; matriz calidad × coste × latencia × privacidad.

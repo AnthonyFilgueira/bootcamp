@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:11.146
+pgvector, Qdrant, Weaviate y Chroma pgvector conviene cuando Postgres ya es el sistema de registro y se desean transacciones, joins y permisos SQL.
+
+00:00:11.146 --> 00:00:16.289
+Qdrant aporta un motor vectorial dedicado con filtros y búsqueda híbrida.
+
+00:00:16.289 --> 00:00:23.023
+Weaviate ofrece un motor con módulos y esquemas; Chroma es útil para prototipos y entornos locales.
+
+00:00:23.023 --> 00:00:31.788
+Decide por carga, filtros, operación, backups, consistencia, coste y experiencia del equipo; no por popularidad.
+
+00:00:31.788 --> 00:00:37.732
+Tabla comparativa: integración, filtros, escalado, operación, coste.

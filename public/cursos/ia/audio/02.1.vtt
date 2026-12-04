@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.995
+Python para pipelines reproducibles En IA Python no es solo sintaxis: es el pegamento entre datasets, transformaciones, entrenamiento, evaluación y despliegue.
+
+00:00:10.995 --> 00:00:22.744
+NumPy aporta tensores y operaciones vectorizadas; Pandas facilita tablas; Matplotlib comunica distribuciones y errores; scikit-learn aporta transformadores y pipelines.
+
+00:00:22.744 --> 00:00:29.246
+Separa código, configuración y datos; fija semillas cuando proceda y registra versiones.
+
+00:00:29.246 --> 00:00:33.483
+CSV → validación → limpieza → transformación → dataset versionado.

@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.989
+Gradiente, pérdida y generalización Un modelo aprende ajustando parámetros para reducir una función de pérdida.
+
+00:00:06.989 --> 00:00:15.511
+El gradiente indica la dirección de mayor incremento; por eso el descenso por gradiente actualiza los parámetros en dirección opuesta.
+
+00:00:15.511 --> 00:00:18.855
+La tasa de aprendizaje controla el tamaño del paso.
+
+00:00:18.855 --> 00:00:31.173
+Una pérdida pequeña en entrenamiento no garantiza generalización: se necesita separar datos de entrenamiento, validación y prueba, evitar fuga de información y evaluar con datos no vistos.
+
+00:00:31.173 --> 00:00:37.407
+Curva de pérdida: entrenamiento frente a validación; punto de divergencia como señal de overfitting.

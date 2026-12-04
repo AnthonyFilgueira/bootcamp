@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:11.238
+Clustering, métricas e interpretabilidad K-means agrupa por distancia y requiere elegir k; DBSCAN detecta densidades y ruido; clustering jerárquico revela estructura.
+
+00:00:11.238 --> 00:00:22.036
+Evalúa clasificación con precision, recall, F1, ROC-AUC o PR-AUC según el costo de errores; regresión con MAE, RMSE y R².
+
+00:00:22.036 --> 00:00:30.488
+Usa matrices de confusión, calibración, importancia por permutación y SHAP con cuidado: explicación no equivale a causalidad.
+
+00:00:30.488 --> 00:00:35.074
+Matriz de confusión y curva precision-recall; silhouette para agrupamientos.

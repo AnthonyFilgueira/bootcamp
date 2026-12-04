@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.890
+De una llamada LLM a un agente Un flujo determinista ejecuta pasos predefinidos; un agente selecciona acciones según observaciones y estado, dentro de límites.
+
+00:00:10.890 --> 00:00:18.239
+Componentes: objetivo, modelo, herramientas, estado, política de terminación, memoria y evaluador.
+
+00:00:18.239 --> 00:00:23.591
+LangGraph modela grafos con estado y control; LangChain integra componentes.
+
+00:00:23.591 --> 00:00:30.116
+MCP normaliza el descubrimiento y uso de herramientas, pero no sustituye autenticación ni autorización.
+
+00:00:30.116 --> 00:00:34.818
+Ciclo: observar → decidir → validar → ejecutar herramienta → observar → terminar.

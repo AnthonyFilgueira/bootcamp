@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.268
+Tokens, embeddings y atención Un LLM recibe texto convertido en tokens, no palabras completas.
+
+00:00:07.268 --> 00:00:12.632
+Cada token se representa mediante un embedding y recibe información posicional.
+
+00:00:12.632 --> 00:00:19.505
+La atención calcula compatibilidad entre consultas y claves, pondera valores y permite mezclar contexto.
+
+00:00:19.505 --> 00:00:26.320
+El modelo predice distribuciones sobre el siguiente token y decodifica según temperatura, top-p y límites.
+
+00:00:26.320 --> 00:00:30.395
+La ventana de contexto limita lo que puede considerar en una petición.
+
+00:00:30.395 --> 00:00:34.900
+Texto → tokenizer → IDs → embeddings + posición → self-attention → logits → token.

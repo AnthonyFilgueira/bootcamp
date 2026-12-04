@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:11.773
+Calidad, sesgo y partición de datos Antes de entrenar, inspecciona tipos, valores ausentes, duplicados, cardinalidad, rangos y distribución de etiquetas.
+
+00:00:11.773 --> 00:00:15.824
+Divide por tiempo, cliente o grupo cuando la estructura lo requiera.
+
+00:00:15.824 --> 00:00:20.561
+Ajusta imputadores y escaladores solo con entrenamiento para evitar leakage.
+
+00:00:20.561 --> 00:00:25.240
+Documenta procedencia, consentimiento, licencia y datos sensibles.
+
+00:00:25.240 --> 00:00:30.929
+Perfilado del dataset; partición estratificada; validación temporal o por grupo.

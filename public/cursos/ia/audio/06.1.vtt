@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.635
+Pipeline RAG y chunking RAG recupera evidencia externa en tiempo de consulta y la entrega al modelo como contexto; no modifica los pesos del modelo.
+
+00:00:10.635 --> 00:00:19.168
+El pipeline incluye extracción, limpieza, chunking, embeddings, índice, retrieval, reranking, contexto y generación.
+
+00:00:19.168 --> 00:00:26.076
+Chunking fijo es una línea base; semántico, por estructura o parent-child preserva relaciones.
+
+00:00:26.076 --> 00:00:30.360
+Conserva fuente, página, permisos y versión documental.
+
+00:00:30.360 --> 00:00:34.783
+Documento → extractor → chunks con metadatos → embeddings → índice vectorial.

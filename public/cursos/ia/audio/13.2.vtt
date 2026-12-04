@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:15.639
+Amenazas y controles Amenazas frecuentes: prompt injection en documentos, exfiltración entre tenants, abuso de herramientas, SSRF, contenido malicioso, fuga de secretos, sesgo y dependencia de proveedor.
+
+00:00:15.639 --> 00:00:25.379
+Mitiga con separación de instrucciones y datos, allowlists, sandbox, validación, ACL, logging seguro, rate limits y revisión humana.
+
+00:00:25.379 --> 00:00:29.013
+Los filtros del modelo no reemplazan controles de aplicación.
+
+00:00:29.013 --> 00:00:36.095
+Modelo de amenazas: activos, actores, fronteras de confianza, amenazas y mitigaciones.

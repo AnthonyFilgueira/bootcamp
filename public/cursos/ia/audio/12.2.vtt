@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:14.988
+Cambios Jotta, Trayecta y Suite: oportunidades Cambios Jotta se estudia como producto de cambios de divisas; Trayecta/NexusCV como plataforma de CV que adapta perfiles a ofertas; Suite Innodite como biblioteca compartida.
+
+00:00:14.988 --> 00:00:26.517
+Prácticas candidatas: detección de anomalías sobre series sintéticas de tipos de cambio, extracción de requisitos de ofertas, ranking explicable y asistente documental de APIs.
+
+00:00:26.517 --> 00:00:30.790
+La implementación se decide tras auditar módulos y contratos reales.
+
+00:00:30.790 --> 00:00:35.619
+Mapa de producto → datos permitidos → caso de uso → baseline → evaluación → integración.
