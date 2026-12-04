@@ -27,6 +27,7 @@ if tokenizer.pad_token is None:
 model = AutoModelForCausalLM.from_pretrained(
     MODEL_ID, quantization_config=quantization, device_map="auto"
 )
+model = prepare_model_for_kbit_training(model)
 dataset = Dataset.from_list([
     {"text": "Pregunta: ¿Qué es RAG?\nRespuesta: Recuperación de evidencia para contexto."},
     {"text": "Pregunta: ¿Qué es QLoRA?\nRespuesta: Adaptación LoRA sobre pesos base cuantizados."},
