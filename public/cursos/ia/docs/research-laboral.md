@@ -14,6 +14,9 @@
 | 04-12-2026; listado actualizado 02-12-2026 | CI&T | AI Solution Architect | Remoto LATAM / Brasil | El listado muestra Python en la ficha; requisitos completos pendientes de verificación en publicación del empleador. |
 | 04-12-2026; listado actualizado 02-12-2026 | Muttdata | Machine Learning Engineer — Databricks | Remoto LATAM | El listado identifica Python/Databricks y rol ML; validar detalle con empleador antes de postular. |
 
+| 04-12-2026; vacantes publicadas en el portal | Mindshaker Talent | AI and LLM Engineer (Junior, Mid, Senior) | Remoto, Latinoamérica | Python, LangChain, proveedores OpenAI/Anthropic y Qdrant; el nivel mid añade LlamaIndex/Pinecone y RAG/MLOps; senior incluye seguridad contra prompt injection. |
+| 04-12-2026; ficha indexada aprox. 3 semanas antes | Bask Health | Applied AI Engineer — Patient Experience | Remoto, Brasil | Etiquetas visibles: Python, TypeScript y JavaScript; el detalle completo debe confirmarse en la publicación original. |
+
 ## Obligatorio frente a deseable (solo cuando el anuncio lo etiqueta)
 - **Workana — AI Engineer:** la ficha separa explícitamente must-have (Python, C#, REST/backend/microservicios, Azure, LLM, LangChain o Semantic Kernel, RAG, embeddings, vector search, inglés C1 y residencia LATAM) de nice-to-have (React y TypeScript).
 - **Belcorp — Artificial Intelligence Engineer:** el anuncio enumera Python, SQL, Git, APIs, LLMs, RAG, embeddings, bases vectoriales, frameworks de agentes, fundamentos ML, evaluación, cloud, contenedores y CI/CD bajo «lo que buscamos»; no separa formalmente obligatorios y deseables.
@@ -57,7 +60,7 @@
 - Workana — AI Engineer, remoto LATAM (27-10-2026): https://remotehunt.app/job/workana-ai-engineer-fc6167b6-b344-4a22-9988-21e309d561d7
 - Remoteli — Machine Learning remoto LATAM (actualizado 02-12-2026): https://remoteli.io/remote-machine-learning-jobs/latin-america
 - Remoteli — LLM remoto LATAM (actualizado 02-12-2026): https://remoteli.io/remote-llm-jobs/latin-america
-- Mindshaker Talent — vacantes AI/LLM y ML: https://mindshaker-talent.com/en/find-jobs
+- Mindshaker Talent — vacantes AI/LLM y ML: https://mindshaker-talent.com/en/find-jobs\n- Jobs Every Hour — Applied AI Engineer en LATAM: https://jobseveryhour.com/locations/latin-america/skills/rag/
 - Jobs Every Hour — vacantes RAG LATAM: https://jobseveryhour.com/locations/latin-america/skills/rag/
 
 ## Limitaciones
