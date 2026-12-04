@@ -59,6 +59,8 @@ jobs:
 
       - name: Commit generated MP3 and WebVTT assets
         run: |
+          git fetch origin curso-ia-innodit
+          git rebase origin/curso-ia-innodit
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add public/cursos/ia/audio/*.mp3 public/cursos/ia/audio/*.vtt
