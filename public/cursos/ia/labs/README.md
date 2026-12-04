@@ -17,7 +17,8 @@ Desde esta carpeta:
 - rag_retrieval.py: recuperación vectorial con filtro de tenant.
 - fastapi_service.py: contrato de servicio de IA; la autenticación real debe integrarse con el backend de identidad.
 - fine_tuning_lora.py: plantilla de SFT/LoRA para un modelo abierto pequeño.
-- fine_tuning_qlora.py: plantilla de SFT/QLoRA con base cuantizada a 4 bits; requiere GPU NVIDIA/CUDA y revisar la licencia del modelo.\n- evaluate_lora.py: smoke evaluation del modelo base frente al adaptador con un golden set no visto; la cobertura de keywords es heurística.
+- fine_tuning_qlora.py: plantilla de SFT/QLoRA con base cuantizada a 4 bits; requiere GPU NVIDIA/CUDA y revisar la licencia del modelo.
+- evaluate_lora.py: smoke evaluation del modelo base frente al adaptador con un golden set no visto; la cobertura de keywords es heurística.
 
 ## Ejecutar RAG local
 
