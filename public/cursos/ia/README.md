@@ -45,3 +45,7 @@ Trabaja solo con datasets sintéticos o datos públicos con licencia. La identid
 
 ## Investigación laboral y fuentes
 Ver docs/research-laboral.md. La fotografía de vacantes está fechada el 04-12-2026 y no representa un censo exhaustivo del mercado.
+
+
+## Interfaz y experiencia de aprendizaje
+La experiencia utiliza una identidad visual premium INNODIT, dashboard con métricas derivadas del progreso real, navegación lateral adaptable, controles accesibles y estilos responsive. La auditoría UX/UI y los criterios de verificación están documentados en docs/ux-audit.md.

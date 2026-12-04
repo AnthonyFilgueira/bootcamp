@@ -30,5 +30,21 @@ class CourseIntegrityTests(unittest.TestCase):
         for name in ("index.html", "evaluation.html", "report.html", "certificate.html", "verify.html"):
             self.assertTrue((ROOT / name).is_file(), name)
 
+    def test_dashboard_and_mobile_navigation_contract(self):
+        html = (ROOT / "index.html").read_text(encoding="utf-8")
+        app = (ROOT / "app.js").read_text(encoding="utf-8")
+        for marker in ("mobileNavToggle", "courseSidebar", "sidebarBackdrop", "dashboardProgress", "dashboardModules", "dashboardLessons"):
+            with self.subTest(marker=marker):
+                self.assertIn(marker, html)
+        self.assertIn("closeMobileNav", app)
+        self.assertIn('aria-selected', html)
+
+    def test_accessibility_and_responsive_styles_are_present(self):
+        css = (ROOT / "styles.css").read_text(encoding="utf-8")
+        for marker in ("max-width:720px", "prefers-reduced-motion", ":focus-visible", ".sidebar-backdrop"):
+            with self.subTest(marker=marker):
+                self.assertIn(marker, css)
+        self.assertTrue((ROOT / "docs" / "ux-audit.md").is_file())
+
 if __name__ == "__main__":
     unittest.main()
