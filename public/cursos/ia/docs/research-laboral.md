@@ -14,6 +14,12 @@
 | 04-12-2026; listado actualizado 02-12-2026 | CI&T | AI Solution Architect | Remoto LATAM / Brasil | El listado muestra Python en la ficha; requisitos completos pendientes de verificación en publicación del empleador. |
 | 04-12-2026; listado actualizado 02-12-2026 | Muttdata | Machine Learning Engineer — Databricks | Remoto LATAM | El listado identifica Python/Databricks y rol ML; validar detalle con empleador antes de postular. |
 
+## Obligatorio frente a deseable (solo cuando el anuncio lo etiqueta)
+- **Workana — AI Engineer:** la ficha separa explícitamente must-have (Python, C#, REST/backend/microservicios, Azure, LLM, LangChain o Semantic Kernel, RAG, embeddings, vector search, inglés C1 y residencia LATAM) de nice-to-have (React y TypeScript).
+- **Belcorp — Artificial Intelligence Engineer:** el anuncio enumera Python, SQL, Git, APIs, LLMs, RAG, embeddings, bases vectoriales, frameworks de agentes, fundamentos ML, evaluación, cloud, contenedores y CI/CD bajo «lo que buscamos»; no separa formalmente obligatorios y deseables.
+- **Credicorp Capital — AI Engineer:** la ficha describe misión y áreas de trabajo, pero no expone una lista formal de must-have/nice-to-have.
+- **BairesDev, Truelogic, CI&T y Muttdata en los listados consultados:** algunos resultados solo exponen cargo, ubicación y etiquetas. No se convierten esas etiquetas en requisitos obligatorios sin una descripción del empleador.
+
 ## Señales observadas, no porcentajes universales
 - En Perú aparecen roles que combinan ingeniería de software con RAG, agentes, LLMs, evaluación y despliegue; los anuncios de Belcorp y Credicorp Capital lo muestran explícitamente.
 - Para posiciones remotas LATAM, Python, APIs, nube, RAG, embeddings y plataformas de datos aparecen en las fichas consultadas.
