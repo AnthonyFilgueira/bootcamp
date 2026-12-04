@@ -22,7 +22,7 @@ Desde public/cursos/ia:
     pip install -r requirements-audio.txt
     python scripts/generate_audio_piper.py
 
-El script descarga ONNX y configuración desde la revisión fijada, guarda MODEL_CARD, sintetiza una narración por lección y convierte WAV a MP3. Los MP3 se guardan en audio/ con los nombres que el reproductor espera. Para regenerar una sola lección:
+El script descarga ONNX y configuración desde la revisión fijada, guarda MODEL_CARD, sintetiza cada frase por separado, concatena los WAV en un MP3 y genera un archivo WebVTT con tiempos medidos de cada frase. Los MP3 y VTT se guardan en audio/ con los nombres que el reproductor espera. Para regenerar una sola lección:
 
     python scripts/generate_audio_piper.py --lesson 01.1
 
