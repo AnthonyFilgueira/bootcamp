@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b1020"><meta name="description" content="Curso audiovisual de Ingeniería Profesional de Inteligencia Artificial — INNODIT">
+<title>INNODIT · Ingeniería de Inteligencia Artificial</title>
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#inicio" aria-label="INNODIT inicio"><span class="brand-mark">I</span><span>INNODIT <small>ACADEMY</small></span></a>
+  <div class="top-actions"><span id="saveState" class="muted">Progreso local</span><button id="resetProgress" class="ghost" type="button">Reiniciar progreso</button></div>
+</header>
+<div class="layout">
+<aside class="sidebar">
+  <div class="course-mini"><span class="eyebrow">PROGRAMA PROFESIONAL</span><h2>Ingeniería de Inteligencia Artificial</h2><p>De fundamentos matemáticos a sistemas de IA en producción.</p>
+  <div class="progress-line"><span id="overallBar"></span></div><div class="progress-meta"><b id="overallPercent">0%</b><span id="completedCount">0 / 32 lecciones</span></div></div>
+  <nav id="moduleNav" aria-label="Módulos del curso"></nav>
+  <div class="sidebar-foot">Participante: <b>Anthony</b><br>Edición: 04 dic 2026</div>
+</aside>
+<main id="main">
+<section id="inicio" class="welcome">
+ <div class="hero-copy"><span class="eyebrow">FORMACIÓN TÉCNICA AVANZADA</span><h1>Construye inteligencia.<br><em>Diseña sistemas reales.</em></h1>
+ <p>Aprende a construir, adaptar, evaluar, integrar y desplegar modelos. No es un curso de consumo de APIs: incluye ML, Deep Learning, Transformers, RAG, fine-tuning, agentes y MLOps.</p>
+ <button id="continueBtn" class="primary">Continuar aprendiendo <span>→</span></button></div>
+ <div class="hero-art" aria-hidden="true"><div class="orb orb-a"></div><div class="orb orb-b"></div><div class="node n1">ML</div><div class="node n2">LLM</div><div class="node n3">RAG</div><div class="node n4">MLOps</div><div class="orbit"></div></div>
+</section>
+<section class="stats">
+ <div><span>RUTA</span><b>4 niveles</b></div><div><span>CONTENIDO</span><b>16 módulos</b></div><div><span>CLASES</span><b>32 lecciones</b></div><div><span>ENFOQUE</span><b>Práctica profesional</b></div>
+</section>
+<section class="workspace">
+ <div class="lesson-column">
+  <div class="section-heading"><div><span class="eyebrow">AULA AUDIOVISUAL</span><h2 id="lessonTitle">Selecciona una lección</h2></div><span id="lessonMeta" class="pill">32 lecciones</span></div>
+  <div class="stage" id="stage">
+   <div class="stage-grid"></div><div class="stage-label">INNODIT · LABORATORIO DE IA</div>
+   <div id="scene" class="scene"><div class="scene-icon">✳</div><h3>El conocimiento se convierte en sistemas</h3><p>Selecciona una lección para comenzar la clase.</p></div>
+   <div id="caption" class="caption" aria-live="polite">La narración y las escenas aparecerán sincronizadas aquí.</div>
+  </div>
+  <div class="player">
+   <div class="player-main"><button id="prevBtn" class="control" aria-label="Lección anterior">◀</button><button id="playBtn" class="play" aria-label="Reproducir">▶</button><button id="nextBtn" class="control" aria-label="Lección siguiente">▶|</button>
+    <div class="timeline"><div class="time-row"><span id="currentTime">00:00</span><span id="duration">--:--</span></div><input id="seek" type="range" min="0" max="100" value="0" aria-label="Posición de reproducción"></div>
+    <label class="speed-label">Velocidad <select id="speed"><option>0.75</option><option selected>1</option><option>1.25</option><option>1.5</option><option>2</option></select></label>
+   </div>
+   <div class="player-secondary"><label><input id="captionsToggle" type="checkbox" checked> Subtítulos</label><label>Volumen <input id="volume" type="range" min="0" max="1" step=".05" value=".9"></label><span id="audioStatus" class="muted">Audio externo: pendiente de generar</span></div>
+  </div>
+  <article class="lesson-content">
+   <div class="tabs"><button class="tab active" data-tab="explain">Explicación</button><button class="tab" data-tab="code">Código</button><button class="tab" data-tab="practice">Práctica</button></div>
+   <div id="tab-explain" class="tab-panel"><p class="placeholder">El contenido de la clase se mostrará aquí.</p></div>
+   <div id="tab-code" class="tab-panel hidden"><pre><code id="codeBlock"># Código de la lección</code></pre><button id="copyCode" class="ghost">Copiar código</button></div>
+   <div id="tab-practice" class="tab-panel hidden"><div id="practiceBlock"></div></div>
+  </article>
+ </div>
+ <aside class="right-rail">
+  <div class="rail-card"><span class="eyebrow">TU RUTA</span><h3>Competencias profesionales</h3><ul class="competencies"><li>Diseñar pipelines de datos y ML</li><li>Entrenar y adaptar modelos</li><li>Construir RAG y agentes seguros</li><li>Desplegar y observar sistemas</li><li>Integrar IA con Laravel y TypeScript</li></ul></div>
+  <div class="rail-card"><span class="eyebrow">EVALUACIÓN</span><h3>Aprendizaje demostrado</h3><p>Una lección se completa al aprobar su comprobación o marcar el reto práctico como entregado. El tiempo de reproducción no otorga progreso por sí solo.</p><div class="progress-line"><span id="moduleBar"></span></div><div class="progress-meta"><b id="modulePercent">0%</b><span id="moduleCount">0 / 2</span></div></div>
+  <div class="rail-card"><span class="eyebrow">RECURSOS</span><h3>Laboratorios</h3><a href="./labs/README.md">Abrir laboratorios Python ↗</a><a href="./audio/README.md">Generar narraciones naturales ↗</a><a href="./docs/referencias.md">Referencias técnicas ↗</a></div>
+ </aside>
+</section>
+<footer>INNODIT · Programa de formación independiente. Certificación interna sujeta a evaluación final y aprobación institucional.</footer>
+</main></div>
+<script src="./app.js" defer></script>
+</body></html>
