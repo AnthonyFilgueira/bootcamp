@@ -1,4 +1,6 @@
 """Track a reproducible scikit-learn baseline with MLflow."""
+import os
+
 import mlflow
 import mlflow.sklearn
 from sklearn.datasets import make_classification
@@ -13,6 +15,10 @@ X_train, X_test, y_train, y_test = train_test_split(
 )
 model = RandomForestClassifier(n_estimators=250, min_samples_leaf=3,
                                class_weight="balanced", random_state=42)
+
+# SQLite is the supported local tracking backend; the legacy file store is
+# disabled in recent MLflow releases. Override with MLFLOW_TRACKING_URI.
+mlflow.set_tracking_uri(os.getenv("MLFLOW_TRACKING_URI", "sqlite:///mlflow.db"))
 mlflow.set_experiment("innodit-ai-tabular-baseline")
 with mlflow.start_run():
     model.fit(X_train, y_train)
@@ -23,5 +29,5 @@ with mlflow.start_run():
     mlflow.log_params({"n_estimators": 250, "min_samples_leaf": 3,
                        "class_weight": "balanced", "random_state": 42})
     mlflow.log_metrics({"f1": f1, "roc_auc": auc})
-    mlflow.sklearn.log_model(model, artifact_path="random-forest-baseline")
+    mlflow.sklearn.log_model(model, name="random-forest-baseline")
     print({"f1": f1, "roc_auc": auc})
