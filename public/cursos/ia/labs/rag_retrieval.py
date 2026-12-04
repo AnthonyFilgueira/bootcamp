@@ -4,12 +4,13 @@ The tenant_id comes from a trusted lab environment variable. In a real service,
 derive it from verified authentication claims, never from a browser field or prompt.
 """
 import os
+import uuid
 import psycopg
 from sentence_transformers import SentenceTransformer
 from pgvector.psycopg import register_vector
 
 DATABASE_URL = os.environ["DATABASE_URL"]
-TENANT_ID = os.environ["LAB_TENANT_ID"]
+TENANT_ID = uuid.UUID(os.environ["LAB_TENANT_ID"])
 MODEL_NAME = os.getenv("EMBEDDING_MODEL", "sentence-transformers/all-MiniLM-L6-v2")
 
 def retrieve(question: str, limit: int = 5):
