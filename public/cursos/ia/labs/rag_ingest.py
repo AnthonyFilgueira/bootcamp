@@ -1,7 +1,8 @@
 """Ingest a tiny synthetic corpus into the example pgvector schema."""
 import os, uuid
 import psycopg
-from pgvector.psycopg import register_vector\nfrom psycopg.types.json import Jsonb
+from pgvector.psycopg import register_vector
+from psycopg.types.json import Jsonb
 from sentence_transformers import SentenceTransformer
 
 DATABASE_URL = os.environ["DATABASE_URL"]
