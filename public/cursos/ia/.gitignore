@@ -1,0 +1,6 @@
+.models/
+.venv/
+labs/.venv/
+labs/mlruns/
+labs/artifacts/
+audio/*.wav
