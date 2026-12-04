@@ -12,7 +12,9 @@ Desde esta carpeta:
 ## Laboratorios
 - ml_baseline.py: clasificación tabular, baseline y métricas con scikit-learn.
 - pytorch_autograd.py: entrenamiento de regresión lineal con autograd.
-- rag_pgvector.sql: esquema de ejemplo para chunks y vectores; requiere PostgreSQL con pgvector.\n- rag_ingest.py: ingesta de documentos sintéticos y embeddings.\n- rag_retrieval.py: recuperación vectorial con filtro de tenant.
+- rag_pgvector.sql: esquema de ejemplo para chunks y vectores; requiere PostgreSQL con pgvector.
+- rag_ingest.py: ingesta de documentos sintéticos y embeddings.
+- rag_retrieval.py: recuperación vectorial con filtro de tenant.
 - fastapi_service.py: contrato de servicio de IA; la autenticación real debe integrarse con el backend de identidad.
 - fine_tuning_lora.py: plantilla de SFT/LoRA para un modelo abierto pequeño. Requiere GPU/VRAM compatible y revisar la licencia del modelo.
 
