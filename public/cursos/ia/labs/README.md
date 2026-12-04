@@ -18,6 +18,17 @@ Desde esta carpeta:
 - fastapi_service.py: contrato de servicio de IA; la autenticación real debe integrarse con el backend de identidad.
 - fine_tuning_lora.py: plantilla de SFT/LoRA para un modelo abierto pequeño. Requiere GPU/VRAM compatible y revisar la licencia del modelo.
 
+## Ejecutar RAG local
+
+    docker compose -f docker-compose.rag.yml up -d
+    psql postgresql://innodit:local-only-change-me@localhost:55432/innodit_rag -f rag_pgvector.sql
+    export DATABASE_URL=postgresql://innodit:local-only-change-me@localhost:55432/innodit_rag
+    export LAB_TENANT_ID=$(python -c 'import uuid; print(uuid.uuid4())')
+    python rag_ingest.py
+    python rag_retrieval.py
+
+Detén el contenedor al terminar con docker compose -f docker-compose.rag.yml down. El password es solo para laboratorio local.
+
 ## Ejecutar
     python ml_baseline.py
     python pytorch_autograd.py
