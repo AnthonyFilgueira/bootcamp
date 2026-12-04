@@ -11,7 +11,9 @@ Desde esta carpeta:
 
 ## Laboratorios
 - ml_baseline.py: clasificación tabular, baseline y métricas con scikit-learn.
-- pytorch_autograd.py: entrenamiento de regresión lineal con autograd.\n- local_llm_inference.py: inferencia local con un modelo abierto pequeño.\n- mlflow_experiment.py: tracking de un baseline con MLflow.
+- pytorch_autograd.py: entrenamiento de regresión lineal con autograd.
+- local_llm_inference.py: inferencia local con un modelo abierto pequeño.
+- mlflow_experiment.py: tracking de un baseline con MLflow.
 - rag_pgvector.sql: esquema de ejemplo para chunks y vectores; requiere PostgreSQL con pgvector.
 - rag_ingest.py: ingesta de documentos sintéticos y embeddings.
 - rag_retrieval.py: recuperación vectorial con filtro de tenant.
