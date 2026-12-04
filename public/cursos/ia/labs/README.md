@@ -25,7 +25,7 @@ Desde esta carpeta:
 ## Ejecutar RAG local
 
     docker compose -f docker-compose.rag.yml up -d
-    psql postgresql://innodit:local-only-change-me@localhost:55432/innodit_rag -f rag_pgvector.sql
+    docker exec -i innodit-ai-pgvector psql -U innodit -d innodit_rag < rag_pgvector.sql
     export DATABASE_URL=postgresql://innodit:local-only-change-me@localhost:55432/innodit_rag
     export LAB_TENANT_ID=$(python -c 'import uuid; print(uuid.uuid4())')
     python rag_ingest.py
