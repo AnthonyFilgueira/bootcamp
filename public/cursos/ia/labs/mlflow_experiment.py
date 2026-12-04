@@ -23,5 +23,5 @@ with mlflow.start_run():
     mlflow.log_params({"n_estimators": 250, "min_samples_leaf": 3,
                        "class_weight": "balanced", "random_state": 42})
     mlflow.log_metrics({"f1": f1, "roc_auc": auc})
-    mlflow.sklearn.log_model(model, name="random-forest-baseline")
+    mlflow.sklearn.log_model(model, artifact_path="random-forest-baseline")
     print({"f1": f1, "roc_auc": auc})
