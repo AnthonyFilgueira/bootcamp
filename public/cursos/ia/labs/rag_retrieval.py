@@ -5,7 +5,7 @@ derive it from verified authentication claims, never from a browser field or pro
 """
 import os
 import psycopg
-from sentence_transformers import SentenceTransformer
+from sentence_transformers import SentenceTransformer\nfrom pgvector.psycopg import register_vector
 
 DATABASE_URL = os.environ["DATABASE_URL"]
 TENANT_ID = os.environ["LAB_TENANT_ID"]
