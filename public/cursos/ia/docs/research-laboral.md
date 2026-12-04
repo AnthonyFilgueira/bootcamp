@@ -60,7 +60,8 @@
 - Workana — AI Engineer, remoto LATAM (27-10-2026): https://remotehunt.app/job/workana-ai-engineer-fc6167b6-b344-4a22-9988-21e309d561d7
 - Remoteli — Machine Learning remoto LATAM (actualizado 02-12-2026): https://remoteli.io/remote-machine-learning-jobs/latin-america
 - Remoteli — LLM remoto LATAM (actualizado 02-12-2026): https://remoteli.io/remote-llm-jobs/latin-america
-- Mindshaker Talent — vacantes AI/LLM y ML: https://mindshaker-talent.com/en/find-jobs\n- Jobs Every Hour — Applied AI Engineer en LATAM: https://jobseveryhour.com/locations/latin-america/skills/rag/
+- Mindshaker Talent — vacantes AI/LLM y ML: https://mindshaker-talent.com/en/find-jobs
+- Jobs Every Hour — Applied AI Engineer en LATAM: https://jobseveryhour.com/locations/latin-america/skills/rag/
 - Jobs Every Hour — vacantes RAG LATAM: https://jobseveryhour.com/locations/latin-america/skills/rag/
 
 ## Limitaciones
