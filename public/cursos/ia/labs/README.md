@@ -16,7 +16,7 @@ Desde esta carpeta:
 - rag_ingest.py: ingesta de documentos sintéticos y embeddings.
 - rag_retrieval.py: recuperación vectorial con filtro de tenant.
 - fastapi_service.py: contrato de servicio de IA; la autenticación real debe integrarse con el backend de identidad.
-- fine_tuning_lora.py: plantilla de SFT/LoRA para un modelo abierto pequeño. Requiere GPU/VRAM compatible y revisar la licencia del modelo.
+- fine_tuning_lora.py: plantilla de SFT/LoRA para un modelo abierto pequeño.\n- fine_tuning_qlora.py: plantilla de SFT/QLoRA con base cuantizada a 4 bits; requiere GPU NVIDIA/CUDA y revisar la licencia del modelo.
 
 ## Ejecutar RAG local
 
