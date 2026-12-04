@@ -1,0 +1,377 @@
+{
+  "course": "Ingeniería Profesional de Inteligencia Artificial — INNODIT",
+  "version": "0.1.0",
+  "updated": "2026-12-04",
+  "participant": "Anthony",
+  "language": "es-419",
+  "modules": [
+    {
+      "id": "01",
+      "title": "Fundamentos matemáticos y pensamiento de ML",
+      "level": "I · Fundamentos",
+      "lessons": [
+        {
+          "id": "01.1",
+          "title": "Representar problemas con datos",
+          "narration": "Una solución de aprendizaje automático comienza traduciendo una pregunta de negocio a variables observables. Cada fila representa una observación; cada columna, una característica; y la etiqueta representa aquello que queremos estimar. Una matriz X contiene características y un vector y contiene etiquetas. Álgebra lineal permite expresar transformaciones como productos matriciales. La probabilidad modela incertidumbre; la estadística ayuda a inferir patrones; el cálculo mide cómo cambia una función; y la optimización busca parámetros que minimizan una pérdida.",
+          "visual": "Matriz X → función fθ → predicción ŷ → pérdida L(y, ŷ).",
+          "code": "import numpy as np\nX = np.array([[1., 2.], [2., 1.], [3., 4.]])\nw = np.array([0.4, 0.6])\ny_hat = X @ w\nprint(y_hat)",
+          "duration": 12
+        },
+        {
+          "id": "01.2",
+          "title": "Gradiente, pérdida y generalización",
+          "narration": "Un modelo aprende ajustando parámetros para reducir una función de pérdida. El gradiente indica la dirección de mayor incremento; por eso el descenso por gradiente actualiza los parámetros en dirección opuesta. La tasa de aprendizaje controla el tamaño del paso. Una pérdida pequeña en entrenamiento no garantiza generalización: se necesita separar datos de entrenamiento, validación y prueba, evitar fuga de información y evaluar con datos no vistos.",
+          "visual": "Curva de pérdida: entrenamiento frente a validación; punto de divergencia como señal de overfitting.",
+          "code": "# Descenso por gradiente para y = 2x\nw = 0.0\nfor _ in range(500):\n    grad = 2 * (w - 2)\n    w -= 0.05 * grad\nprint(round(w, 4))",
+          "duration": 12
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "Python científico y preparación de datos",
+      "level": "I · Fundamentos",
+      "lessons": [
+        {
+          "id": "02.1",
+          "title": "Python para pipelines reproducibles",
+          "narration": "En IA Python no es solo sintaxis: es el pegamento entre datasets, transformaciones, entrenamiento, evaluación y despliegue. NumPy aporta tensores y operaciones vectorizadas; Pandas facilita tablas; Matplotlib comunica distribuciones y errores; scikit-learn aporta transformadores y pipelines. Separa código, configuración y datos; fija semillas cuando proceda y registra versiones.",
+          "visual": "CSV → validación → limpieza → transformación → dataset versionado.",
+          "code": "import pandas as pd\nfrom sklearn.pipeline import Pipeline\nfrom sklearn.impute import SimpleImputer\nfrom sklearn.preprocessing import StandardScaler\npipe = Pipeline([('imputer', SimpleImputer()), ('scale', StandardScaler())])",
+          "duration": 12
+        },
+        {
+          "id": "02.2",
+          "title": "Calidad, sesgo y partición de datos",
+          "narration": "Antes de entrenar, inspecciona tipos, valores ausentes, duplicados, cardinalidad, rangos y distribución de etiquetas. Divide por tiempo, cliente o grupo cuando la estructura lo requiera. Ajusta imputadores y escaladores solo con entrenamiento para evitar leakage. Documenta procedencia, consentimiento, licencia y datos sensibles.",
+          "visual": "Perfilado del dataset; partición estratificada; validación temporal o por grupo.",
+          "code": "from sklearn.model_selection import train_test_split\nX_train, X_test, y_train, y_test = train_test_split(X, y, test_size=.2, stratify=y, random_state=42)",
+          "duration": 12
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Machine Learning clásico",
+      "level": "II · Sistemas inteligentes",
+      "lessons": [
+        {
+          "id": "03.1",
+          "title": "Regresión, clasificación y árboles",
+          "narration": "Regresión estima magnitudes continuas; clasificación asigna clases. Empieza con una línea base interpretable. Regresión lineal y logística ayudan a entender relaciones; árboles modelan reglas; Random Forest reduce varianza mediante ensambles; Gradient Boosting corrige errores secuencialmente. XGBoost y LightGBM suelen ser fuertes en datos tabulares, pero deben compararse con validación honesta.",
+          "visual": "Árbol de decisión: divisiones por variables; bosque: agregación de muchos árboles.",
+          "code": "from sklearn.ensemble import RandomForestClassifier\nfrom sklearn.metrics import classification_report\nmodel = RandomForestClassifier(n_estimators=300, random_state=42)\nmodel.fit(X_train, y_train)\nprint(classification_report(y_test, model.predict(X_test)))",
+          "duration": 12
+        },
+        {
+          "id": "03.2",
+          "title": "Clustering, métricas e interpretabilidad",
+          "narration": "K-means agrupa por distancia y requiere elegir k; DBSCAN detecta densidades y ruido; clustering jerárquico revela estructura. Evalúa clasificación con precision, recall, F1, ROC-AUC o PR-AUC según el costo de errores; regresión con MAE, RMSE y R². Usa matrices de confusión, calibración, importancia por permutación y SHAP con cuidado: explicación no equivale a causalidad.",
+          "visual": "Matriz de confusión y curva precision-recall; silhouette para agrupamientos.",
+          "code": "from sklearn.metrics import ConfusionMatrixDisplay, f1_score\npred = model.predict(X_test)\nprint('F1:', f1_score(y_test, pred, average='weighted'))",
+          "duration": 12
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Deep Learning con PyTorch",
+      "level": "II · Sistemas inteligentes",
+      "lessons": [
+        {
+          "id": "04.1",
+          "title": "Redes neuronales y backpropagation",
+          "narration": "Una neurona combina entradas con pesos y sesgo, aplica una función de activación y transmite el resultado. Las capas componen funciones. Durante forward pass se calcula la predicción y la pérdida; autograd calcula derivadas; el optimizador actualiza parámetros. PyTorch es la prioridad didáctica por su ecosistema, flexibilidad y adopción en investigación y modelos abiertos. TensorFlow/Keras sigue siendo relevante en producción y ecosistemas existentes.",
+          "visual": "Tensor → capas lineales → ReLU → logits → loss → backward → optimizer.step().",
+          "code": "import torch\nfrom torch import nn\nmodel = nn.Sequential(nn.Linear(10, 32), nn.ReLU(), nn.Linear(32, 2))\nx = torch.randn(8, 10)\nlogits = model(x)\nloss = nn.CrossEntropyLoss()(logits, torch.randint(0, 2, (8,)))\nloss.backward()",
+          "duration": 12
+        },
+        {
+          "id": "04.2",
+          "title": "CNN, secuencias, atención y GPU",
+          "narration": "CNN explotan patrones locales y compartición de pesos en imágenes. RNN y LSTM procesan secuencias con estado; Transformers usan atención para relacionar tokens en paralelo. Transfer learning reutiliza representaciones preentrenadas y suele ser la primera opción frente a entrenar desde cero. GPU acelera operaciones matriciales; mide memoria, throughput y latencia, no solo uso de GPU.",
+          "visual": "Imagen → convoluciones → mapas de características; tokens → atención → bloques Transformer.",
+          "code": "device = 'cuda' if torch.cuda.is_available() else 'cpu'\nmodel = model.to(device)\nprint('device:', device)",
+          "duration": 12
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "LLM, Transformers e inferencia",
+      "level": "II · Sistemas inteligentes",
+      "lessons": [
+        {
+          "id": "05.1",
+          "title": "Tokens, embeddings y atención",
+          "narration": "Un LLM recibe texto convertido en tokens, no palabras completas. Cada token se representa mediante un embedding y recibe información posicional. La atención calcula compatibilidad entre consultas y claves, pondera valores y permite mezclar contexto. El modelo predice distribuciones sobre el siguiente token y decodifica según temperatura, top-p y límites. La ventana de contexto limita lo que puede considerar en una petición.",
+          "visual": "Texto → tokenizer → IDs → embeddings + posición → self-attention → logits → token.",
+          "code": "from transformers import AutoTokenizer, AutoModelForCausalLM\nname = 'Qwen/Qwen2.5-0.5B-Instruct'\ntok = AutoTokenizer.from_pretrained(name)\nmodel = AutoModelForCausalLM.from_pretrained(name)\ninputs = tok('Explica RAG en una frase.', return_tensors='pt')",
+          "duration": 12
+        },
+        {
+          "id": "05.2",
+          "title": "Diseño de inferencia y selección de modelos",
+          "narration": "Selecciona modelos por calidad medida en tu tarea, licencia, privacidad, latencia, throughput, contexto, idioma, coste total y capacidad de servirlos. Structured outputs reducen ambigüedad; function calling permite proponer llamadas a herramientas, pero la aplicación debe validar argumentos y permisos. Compara modelos con un conjunto de pruebas propio y versionado.",
+          "visual": "Gateway de modelos; matriz calidad × coste × latencia × privacidad.",
+          "code": "# Mide tiempo y tokens en tu harness de evaluación\n# Registra modelo, versión, prompt, parámetros y resultado.",
+          "duration": 12
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "RAG avanzado y búsqueda",
+      "level": "II · Sistemas inteligentes",
+      "lessons": [
+        {
+          "id": "06.1",
+          "title": "Pipeline RAG y chunking",
+          "narration": "RAG recupera evidencia externa en tiempo de consulta y la entrega al modelo como contexto; no modifica los pesos del modelo. El pipeline incluye extracción, limpieza, chunking, embeddings, índice, retrieval, reranking, contexto y generación. Chunking fijo es una línea base; semántico, por estructura o parent-child preserva relaciones. Conserva fuente, página, permisos y versión documental.",
+          "visual": "Documento → extractor → chunks con metadatos → embeddings → índice vectorial.",
+          "code": "# Cada chunk conserva trazabilidad y autorización\nchunk = {'text': '...', 'tenant_id': 't_123', 'source_id': 'doc_7', 'page': 4}",
+          "duration": 12
+        },
+        {
+          "id": "06.2",
+          "title": "Retrieval híbrido, reranking y evaluación",
+          "narration": "Búsqueda semántica encuentra significado; búsqueda léxica encuentra términos exactos. La búsqueda híbrida combina ambas, por ejemplo con Reciprocal Rank Fusion. Filtra por tenant y permisos antes de devolver resultados. Un reranker ordena candidatos con más precisión. Evalúa recall@k, MRR y nDCG para retrieval; faithfulness, relevancia y cobertura de citas para respuestas. Prueba prompt injection en documentos y trata el contenido recuperado como dato no confiable.",
+          "visual": "Consulta → rewrite opcional → BM25 + vector → RRF → reranker → contexto citado.",
+          "code": "# pgvector: vecinos cercanos y filtro de tenant en SQL\nSELECT id, content FROM chunks\nWHERE tenant_id = :tenant\nORDER BY embedding <=> :query_embedding LIMIT 8;",
+          "duration": 12
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Vector databases y arquitectura de datos",
+      "level": "II · Sistemas inteligentes",
+      "lessons": [
+        {
+          "id": "07.1",
+          "title": "pgvector, Qdrant, Weaviate y Chroma",
+          "narration": "pgvector conviene cuando Postgres ya es el sistema de registro y se desean transacciones, joins y permisos SQL. Qdrant aporta un motor vectorial dedicado con filtros y búsqueda híbrida. Weaviate ofrece un motor con módulos y esquemas; Chroma es útil para prototipos y entornos locales. Decide por carga, filtros, operación, backups, consistencia, coste y experiencia del equipo; no por popularidad.",
+          "visual": "Tabla comparativa: integración, filtros, escalado, operación, coste.",
+          "code": "# PostgreSQL + pgvector mantiene vectores junto a datos relacionales\nCREATE EXTENSION IF NOT EXISTS vector;\nCREATE INDEX ON chunks USING hnsw (embedding vector_cosine_ops);",
+          "duration": 12
+        },
+        {
+          "id": "07.2",
+          "title": "Aislamiento multitenant y seguridad",
+          "narration": "El filtro de tenant no puede depender del prompt ni de metadatos aportados por el usuario. Deriva identidad y permisos de la sesión autenticada, aplica autorización en servidor y filtra en cada consulta. Evita IDs predecibles como único control. Añade pruebas negativas de acceso cruzado, auditoría, retención, borrado y cifrado. Considera RLS en PostgreSQL y defensa en profundidad.",
+          "visual": "Identidad → autorización → filtro tenant → retrieval → verificación de ACL → respuesta.",
+          "code": "-- Ejemplo conceptual: políticas RLS deben usar identidad validada\nALTER TABLE chunks ENABLE ROW LEVEL SECURITY;\n-- Crear política específica según el mecanismo de identidad del sistema.",
+          "duration": 12
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Fine-tuning, LoRA y entrenamiento",
+      "level": "III · Adaptación y entrenamiento",
+      "lessons": [
+        {
+          "id": "08.1",
+          "title": "Entrenar desde cero vs adaptar",
+          "narration": "Entrenar desde cero inicializa pesos y aprende representaciones desde grandes corpus; exige datos, cómputo, investigación y presupuesto sustancial. Fine-tuning continúa el entrenamiento de un modelo preentrenado con ejemplos de una tarea. LoRA entrena matrices de bajo rango y congela pesos base; QLoRA combina cuantización de 4 bits y adaptadores. RAG añade conocimiento recuperable sin entrenar pesos. Prompt engineering controla instrucciones sin cambiar parámetros.",
+          "visual": "Cinco carriles: prompt, RAG, LoRA/QLoRA, fine-tuning completo, pretraining.",
+          "code": "# Comparar antes y después con el mismo conjunto de evaluación\n# No usar ejemplos de evaluación como datos de entrenamiento.",
+          "duration": 12
+        },
+        {
+          "id": "08.2",
+          "title": "Dataset, SFT y PEFT reproducibles",
+          "narration": "Construye datos representativos, limpios y licenciados. Define esquema, deduplica, separa train/validation/test y documenta anotadores. Supervised fine-tuning optimiza respuestas objetivo; PEFT reduce parámetros entrenables. Registra modelo base y commit, dataset hash, tokenizer, hiperparámetros, hardware, semilla, métricas y adaptador. Evalúa regresiones, seguridad y comportamiento fuera de distribución.",
+          "visual": "Dataset versionado → SFTTrainer → adaptador LoRA → evaluación comparativa → registro.",
+          "code": "from peft import LoraConfig\nfrom trl import SFTConfig, SFTTrainer\npeft = LoraConfig(r=16, lora_alpha=32, lora_dropout=0.05, task_type='CAUSAL_LM')\n# SFTTrainer(..., peft_config=peft)",
+          "duration": 12
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "title": "Agentes, herramientas y MCP",
+      "level": "III · Adaptación y entrenamiento",
+      "lessons": [
+        {
+          "id": "09.1",
+          "title": "De una llamada LLM a un agente",
+          "narration": "Un flujo determinista ejecuta pasos predefinidos; un agente selecciona acciones según observaciones y estado, dentro de límites. Componentes: objetivo, modelo, herramientas, estado, política de terminación, memoria y evaluador. LangGraph modela grafos con estado y control; LangChain integra componentes. MCP normaliza el descubrimiento y uso de herramientas, pero no sustituye autenticación ni autorización.",
+          "visual": "Ciclo: observar → decidir → validar → ejecutar herramienta → observar → terminar.",
+          "code": "# Herramientas con allowlist y validación de esquema\nALLOWED = {'lookup_invoice'}\ndef dispatch(name, args, principal):\n    if name not in ALLOWED: raise PermissionError(name)\n    authorize(principal, name, args)\n    return tools[name](**args)",
+          "duration": 12
+        },
+        {
+          "id": "09.2",
+          "title": "Orquestación segura y evaluación",
+          "narration": "Limita herramientas, argumentos, tiempo, presupuesto y número de pasos. Exige aprobación humana para pagos, borrados y cambios irreversibles. La memoria debe tener retención y aislamiento explícitos. Evalúa éxito de tarea, pasos innecesarios, llamadas inválidas, fugas de datos, coste y latencia. Registra entradas, decisiones observables, herramientas, resultados y aprobaciones; no registres secretos.",
+          "visual": "Agente con permisos de solo lectura; aprobación humana para acciones mutantes.",
+          "code": "# Patrón human-in-the-loop\nif action.risk == 'high':\n    approval = await request_approval(action)\n    if not approval: return 'Acción cancelada'",
+          "duration": 12
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "title": "MLOps, LLMOps y serving",
+      "level": "IV · Producción",
+      "lessons": [
+        {
+          "id": "10.1",
+          "title": "Experimentos, modelos y CI/CD",
+          "narration": "MLflow registra parámetros, métricas, artefactos y modelos; el Model Registry conserva linaje y versiones. Cada entrenamiento debe ser reproducible y promovido mediante pruebas. Docker empaqueta runtime; Kubernetes aporta orquestación cuando la escala y operación lo justifican. Para serving de LLM considera vLLM o TGI; mide tokens por segundo, p50/p95, concurrencia, coste y errores.",
+          "visual": "Commit + dataset + config → entrenamiento → MLflow → validación → staging → producción.",
+          "code": "import mlflow\nwith mlflow.start_run():\n    mlflow.log_param('model', 'baseline')\n    mlflow.log_metric('f1', 0.91) # sustituir por métrica realmente medida",
+          "duration": 12
+        },
+        {
+          "id": "10.2",
+          "title": "Observabilidad, coste y gobernanza",
+          "narration": "Observa calidad, drift, distribución de entradas, latencia, tokens, errores, disponibilidad y coste por tenant. Mantén evaluaciones offline y online, alertas y rollback. Aplica redacción de PII, gestión de secretos, control de acceso, retención, inventario de modelos y evaluación de riesgos. GPU y CUDA requieren perfiles medidos; cuantización reduce memoria a cambio de posibles cambios de calidad.",
+          "visual": "Dashboard: latencia, tokens, coste, tasa de abstención, groundedness, drift.",
+          "code": "# Instrumenta cada petición con request_id, model_version y tenant_id\n# No incluyas prompts sensibles ni secretos en logs.",
+          "duration": 12
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "title": "Integración empresarial: Laravel, Node y TypeScript",
+      "level": "IV · Producción",
+      "lessons": [
+        {
+          "id": "11.1",
+          "title": "Arquitectura de servicio Python",
+          "narration": "Separa el servicio de IA cuando tenga dependencias, escalado, GPU, ciclo de despliegue o equipo distinto. Mantén lógica de negocio, identidad y autorización en el backend principal. Laravel puede consumir FastAPI por HTTP, publicar trabajos en colas y recibir resultados por eventos. Usa contratos versionados, idempotencia, timeouts, circuit breakers y trazabilidad distribuida.",
+          "visual": "Laravel API → cola/evento → FastAPI → modelo/vector store → respuesta estructurada.",
+          "code": "from fastapi import FastAPI\nfrom pydantic import BaseModel\napp = FastAPI()\nclass Request(BaseModel):\n    tenant_id: str\n    question: str\n@app.post('/v1/answer')\nasync def answer(req: Request):\n    return {'status': 'accepted', 'tenant_id': req.tenant_id}",
+          "duration": 12
+        },
+        {
+          "id": "11.2",
+          "title": "Diseño de APIs y límites de confianza",
+          "narration": "Nunca aceptes tenant_id como autoridad si el cliente puede manipularlo; deriva el contexto de identidad desde un token firmado o una llamada interna autenticada. Valida payloads, aplica rate limits, cuotas, scopes, idempotency keys y protección contra replay. React y React Native consumen APIs de negocio, no credenciales de proveedores de modelos.",
+          "visual": "Cliente → Laravel auth → API interna firmada → servicio Python.",
+          "code": "# Validar JWT y claims en middleware; el ejemplo no sustituye la implementación real.",
+          "duration": 12
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "title": "Laboratorios aplicados a INNODIT",
+      "level": "IV · Producción",
+      "lessons": [
+        {
+          "id": "12.1",
+          "title": "Organízate: clasificación y asistente de finanzas",
+          "narration": "El README del producto describe una aplicación multitenant para gestión administrativa personal, familiar y de negocios, con aislamiento por espacio. Casos de estudio posibles: clasificación sugerida de movimientos, extracción de comprobantes y explicación de cuotas. Son hipótesis de laboratorio, no funcionalidades existentes. No se envían datos financieros reales a modelos externos sin autorización, minimización y política de privacidad.",
+          "visual": "Comprobante sintético → OCR/extracción → validación → sugerencia → confirmación humana.",
+          "code": "# Dataset sintético únicamente; nunca cargar información financiera real al laboratorio.",
+          "duration": 12
+        },
+        {
+          "id": "12.2",
+          "title": "Cambios Jotta, Trayecta y Suite: oportunidades",
+          "narration": "Cambios Jotta se estudia como producto de cambios de divisas; Trayecta/NexusCV como plataforma de CV que adapta perfiles a ofertas; Suite Innodite como biblioteca compartida. Prácticas candidatas: detección de anomalías sobre series sintéticas de tipos de cambio, extracción de requisitos de ofertas, ranking explicable y asistente documental de APIs. La implementación se decide tras auditar módulos y contratos reales.",
+          "visual": "Mapa de producto → datos permitidos → caso de uso → baseline → evaluación → integración.",
+          "code": "# No inferir decisiones financieras ni modificar datos de producción con salidas no verificadas.",
+          "duration": 12
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "title": "Evaluación avanzada y seguridad",
+      "level": "IV · Producción",
+      "lessons": [
+        {
+          "id": "13.1",
+          "title": "Evals para RAG y LLM",
+          "narration": "Crea un golden set representativo y versionado. Para retrieval mide recall@k, MRR y nDCG; para respuestas mide exactitud, relevancia, groundedness, citas y abstención. Combina evaluación determinista, revisión humana y LLM-as-judge calibrado. Incluye casos adversariales, datos fuera de dominio, preguntas sin respuesta y regresiones entre versiones.",
+          "visual": "Pipeline de evaluación: dataset → retrieval → respuesta → métricas → revisión → release gate.",
+          "code": "# Mantener preguntas, evidencias esperadas y criterios separados del prompt de producción.",
+          "duration": 12
+        },
+        {
+          "id": "13.2",
+          "title": "Amenazas y controles",
+          "narration": "Amenazas frecuentes: prompt injection en documentos, exfiltración entre tenants, abuso de herramientas, SSRF, contenido malicioso, fuga de secretos, sesgo y dependencia de proveedor. Mitiga con separación de instrucciones y datos, allowlists, sandbox, validación, ACL, logging seguro, rate limits y revisión humana. Los filtros del modelo no reemplazan controles de aplicación.",
+          "visual": "Modelo de amenazas: activos, actores, fronteras de confianza, amenazas y mitigaciones.",
+          "code": "# Toda acción mutante debe pasar autorización de servidor, no solo una instrucción al LLM.",
+          "duration": 12
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "title": "Proyecto integrador: RAG multitenant",
+      "level": "IV · Producción",
+      "lessons": [
+        {
+          "id": "14.1",
+          "title": "Construir el pipeline completo",
+          "narration": "Implementa un RAG sobre documentación pública/sintética: extracción, limpieza, chunking, embeddings, pgvector, búsqueda híbrida, reranking, citas y evaluación. Usa un tenant por dataset de prueba. La API recibe identidad autenticada, aplica ACL y devuelve referencias de evidencia. Mide baseline antes de optimizar y registra decisiones de diseño.",
+          "visual": "Diagrama end-to-end con etiquetas de datos sintéticos y controles de acceso.",
+          "code": "# Entregable: API FastAPI, migraciones, dataset de evaluación, pruebas de aislamiento y README.",
+          "duration": 12
+        },
+        {
+          "id": "14.2",
+          "title": "Pruebas, demo y criterios de aceptación",
+          "narration": "El proyecto aprueba cuando responde con evidencia, se abstiene sin evidencia, cita fuentes, mantiene aislamiento, registra métricas y supera pruebas de acceso cruzado. Añade pruebas de latencia y coste, despliegue reproducible y plan de rollback. La demo debe distinguir datos simulados de servicios ejecutados realmente.",
+          "visual": "Checklist automatizable: calidad, seguridad, operación, reproducibilidad y documentación.",
+          "code": "# Tests obligatorios: tenant A no recupera documentos de tenant B.",
+          "duration": 12
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "title": "Proyecto integrador: adaptación de modelo",
+      "level": "III · Adaptación y entrenamiento",
+      "lessons": [
+        {
+          "id": "15.1",
+          "title": "Fine-tuning con LoRA/QLoRA",
+          "narration": "Selecciona un modelo abierto pequeño compatible con hardware disponible y licencia aceptable. Construye un dataset de instrucciones específico y sintético o autorizado. Ejecuta SFT con LoRA; si la GPU y librerías lo permiten, prueba QLoRA. Compara el modelo base y el adaptado en un golden set idéntico. No asumas que fine-tuning añade conocimiento actualizado.",
+          "visual": "Modelo base → adaptador → comparación de respuestas → artefacto versionado.",
+          "code": "# Guardar config, hashes, logs, adapter y resultados de evaluación.",
+          "duration": 12
+        },
+        {
+          "id": "15.2",
+          "title": "Informe experimental y decisión técnica",
+          "narration": "Compara exactitud, formato, robustez, seguridad, latencia, VRAM y coste. Si RAG resuelve el problema con mejor trazabilidad, no fuerces fine-tuning. Si el modelo empeora en capacidades generales, documenta regresiones y descarta el adaptador. Publica modelo y dataset solo cuando licencias y privacidad lo permitan.",
+          "visual": "Tabla antes/después con intervalo y ejemplos revisados.",
+          "code": "# Decisión: promover, repetir experimento o revertir; nunca elegir por una sola métrica.",
+          "duration": 12
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "title": "Especialidades y preparación profesional",
+      "level": "IV · Producción",
+      "lessons": [
+        {
+          "id": "16.1",
+          "title": "Rutas laborales de IA",
+          "narration": "AI Engineer prioriza integración, RAG, agentes, evaluación y producción. ML Engineer domina datos, modelos predictivos, entrenamiento y serving. LLM Engineer profundiza en Transformers, inferencia, adaptación y evaluación. Applied AI Engineer conecta producto, workflows y métricas de negocio. Deep Learning Engineer se especializa en arquitecturas y optimización. MLOps Engineer construye plataformas, pipelines, registro, despliegue y observabilidad.",
+          "visual": "Matriz de competencias por rol: fundamentos, ML, LLM, sistemas, GPU, cloud, seguridad.",
+          "code": "# Construye un portfolio con proyectos medibles, README reproducible y trade-offs documentados.",
+          "duration": 12
+        },
+        {
+          "id": "16.2",
+          "title": "Entrevista técnica y portfolio",
+          "narration": "Prepara explicaciones de leakage, bias-variance, precision/recall, embeddings, atención, RAG vs fine-tuning, LoRA, evaluación y despliegue. Practica diseño de sistemas: volumen, SLA, privacidad, coste, fallos y fallback. Presenta decisiones y resultados reales, no solo demos. La matriz laboral del curso usa anuncios observados el 4 de diciembre de 2026 y distingue requisitos publicados de tendencias.",
+          "visual": "Caso de diseño: asistente RAG empresarial con 100 tenants, ACL y auditoría.",
+          "code": "# Entrega final: arquitectura, código, tests, benchmark, threat model y demo.",
+          "duration": 12
+        }
+      ]
+    }
+  ]
+}
