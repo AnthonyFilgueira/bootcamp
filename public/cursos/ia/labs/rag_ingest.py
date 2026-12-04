@@ -1,7 +1,7 @@
 """Ingest a tiny synthetic corpus into the example pgvector schema."""
 import os, uuid
 import psycopg
-from pgvector.psycopg import register_vector
+from pgvector.psycopg import register_vector\nfrom psycopg.types.json import Jsonb
 from sentence_transformers import SentenceTransformer
 
 DATABASE_URL = os.environ["DATABASE_URL"]
@@ -30,7 +30,7 @@ def main():
                 cur.execute(
                     """INSERT INTO rag_chunks(document_id, tenant_id, chunk_index, content, metadata, embedding)
                        VALUES (%s,%s,%s,%s,%s,%s)""",
-                    (document_id, TENANT_ID, 0, text, {"kind": "synthetic"}, vector),
+                    (document_id, TENANT_ID, 0, text, Jsonb({"kind": "synthetic"}), vector),
                 )
         conn.commit()
     print("Corpus sintético insertado.")
